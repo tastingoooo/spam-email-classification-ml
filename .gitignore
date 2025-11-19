@@ -46,7 +46,7 @@ venv.bak/
 .env.production.local
 
 # Streamlit
-.streamlit/
+# .streamlit/
 
 # Data files (if large)
 # data/*.csv
